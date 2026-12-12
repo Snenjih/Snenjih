@@ -5,7 +5,7 @@
 I'm a passionate full-stack developer with a keen interest in open-source projects. <br/>
 I love exploring new technologies and contributing to innovative solutions.
 
-Founder & Developer building <a href="https://github.com/Snenjih/Labonair">Labonair</a> and <a href="https://github.com/Snenjih/Rig">Rig browser<a/>.
+Founder & Developer building <a href="https://github.com/Snenjih/Labonair">Labonair</a>, <a href="https://github.com/Snenjih/cstack">cstack</a> and <a href="https://github.com/Snenjih/Rig">Rig browser<a/>.
 
 <a href="https://www.labonair.app">Website</a> ·
 Contact: [info@snenjih.de](mailto:info@snenjih.de)

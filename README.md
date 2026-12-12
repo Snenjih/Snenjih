@@ -1,5 +1,3 @@
-<img src="code.jpg" align="left" width="200"/>
-
 # **Hello, I'm Snenjih 👋**
 
 I'm a passionate full-stack developer with a keen interest in open-source projects. I love exploring new technologies and contributing to innovative solutions.
